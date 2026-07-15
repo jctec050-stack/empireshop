@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Empire Shop</title>
+  <rect width="64" height="64" rx="16" fill="#0a0a0a"/>
+  <path d="M16 20h10l6 9 6-9h10L37 34l12 10H38l-6-9-6 9H15l12-10z" fill="#f0b72f"/>
+</svg>
